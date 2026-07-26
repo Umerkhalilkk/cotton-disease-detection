@@ -2,12 +2,10 @@
 
 An automated cotton leaf disease classification system using a custom Convolutional Neural Network (CNN) and a MobileNetV2 transfer learning model. Classifies leaf images into four categories: Bacterial Blight, Curl Virus, Fusarium Wilt, and Healthy.
 
-Built for the Artificial Intelligence and Machine Learning Lab (Complex Engineering Activity), BS Robotics and Intelligent Systems, Bahria University Karachi Campus (BS RIS-6A, Spring 2026), under Miss Laila Nadeem.
-
 ## Team
 
-- Muhammad Umer — 02-239232-023
-- Muhammad Ashhad Usmani — 02-239232-008
+- Muhammad Umer
+- Muhammad Ashhad Usmani
 
 ## Overview
 
@@ -91,3 +89,7 @@ This project demonstrates a complete pipeline for automated cotton leaf disease 
 - [TensorFlow Documentation — image_dataset_from_directory](https://www.tensorflow.org/api_docs/python/tf/keras/utils/image_dataset_from_directory)
 - [Kaggle Cotton Disease Dataset](https://www.kaggle.com/datasets/janmejaybhoi/cotton-disease-dataset)
 - Pedregosa, F. et al. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825-2830.
+
+## License
+
+This project is released under the MIT License. See [`LICENSE`](LICENSE) for details.
